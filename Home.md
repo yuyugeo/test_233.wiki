@@ -1,4 +1,4 @@
-Welcome to the test wiki!
+[相關連結](https://ithelp.ithome.com.tw/articles/10262305)Welcome to the test wiki!
 Owner:Jenny
 Contributor:123
 
